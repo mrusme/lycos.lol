@@ -1,0 +1,4 @@
+'(.*\.)?m.twitter\.com$': 'xcancel.com'
+'(.*\.)?mobile.twitter\.com$': 'xcancel.com'
+'^(about\www\.)?twitter\.com$': 'xcancel.com'
+'^(.*\.)?x\.com$': 'xcancel.com'

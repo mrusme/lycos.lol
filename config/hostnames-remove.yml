@@ -1,0 +1,7 @@
+- '(.*\.)?linkedin.com$'
+- '(.*\.)?pinterest.com$'
+- '(.*\.)?facebook.com$'
+- '(.*\.)?tiktok.com$'
+- '(.*\.)?instagram.com$'
+- '(.*\.)?temu.com$'
+- '(.*\.)?quora.com$'

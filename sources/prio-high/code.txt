@@ -1,0 +1,3 @@
+sr.ht
+codeberg.org
+github.com
